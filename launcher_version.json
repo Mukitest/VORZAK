@@ -1,3 +1,8 @@
 {
-  "version": "0.5"
+  "version": "0.5",
+  "launcher_version": "0.5",
+  "url": "https://github.com/Mukitest/VORZAK/releases/download/VORZAK/VORZAK_Launcher.exe",
+  "launcher_url": "https://github.com/Mukitest/VORZAK/releases/download/VORZAK/VORZAK_Launcher.exe",
+  "changelog": "",
+  "updated_at": "2026-12-04T14:06:58.432613+00:00"
 }
