@@ -4,10 +4,10 @@
   "url": "https://github.com/Mukitest/VORZAK/releases/download/VORZAK/VORZAK_Launcher.exe",
   "launcher_url": "https://github.com/Mukitest/VORZAK/releases/download/VORZAK/VORZAK_Launcher.exe",
   "changelog": "",
-  "updated_at": "2026-12-05T15:37:43.447626+00:00",
+  "updated_at": "2026-12-05T15:38:35.884275+00:00",
   "sha256": "333f13df5b94faf1b17faed8df96c1f88aef4c17692c149b174af7bdfd3b9f5c",
-  "maintenance": true,
-  "maintenance_message": "Bonjour c'est Mukilan",
-  "message": "Bonjour c'est Mukilan",
+  "maintenance": false,
+  "maintenance_message": "",
+  "message": "",
   "size": 102971719
 }
