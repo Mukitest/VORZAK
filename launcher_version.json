@@ -4,8 +4,8 @@
   "url": "https://github.com/Mukitest/VORZAK/releases/download/VORZAK/VORZAK_Launcher.exe",
   "launcher_url": "https://github.com/Mukitest/VORZAK/releases/download/VORZAK/VORZAK_Launcher.exe",
   "changelog": "",
-  "updated_at": "2026-12-05T14:20:15.542686+00:00",
+  "updated_at": "2026-12-05T14:21:30.676966+00:00",
   "sha256": "794375932a718453c8bd7a7ac5c08daa6632cadf987817220f90def8be4af1c3",
-  "maintenance": true,
-  "maintenance_message": "Maintenance serveur en cours. Revenez bientôt."
+  "maintenance": false,
+  "maintenance_message": ""
 }
