@@ -4,10 +4,10 @@
   "url": "https://github.com/Mukitest/VORZAK/releases/download/VORZAK/VORZAK_Launcher.exe",
   "launcher_url": "https://github.com/Mukitest/VORZAK/releases/download/VORZAK/VORZAK_Launcher.exe",
   "changelog": "",
-  "updated_at": "2026-12-08T13:03:33.031186+00:00",
+  "updated_at": "2026-12-08T13:04:15.814894+00:00",
   "sha256": "3b0033eadc1f9151c71e77d41d3eca1b839304397e261a542a3237acd6941e76",
-  "maintenance": true,
-  "maintenance_message": "Thibualt est le GOAT !",
-  "message": "Thibualt est le GOAT !",
+  "maintenance": false,
+  "maintenance_message": "",
+  "message": "",
   "size": 110142893
 }
